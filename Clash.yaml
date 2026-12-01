@@ -146,7 +146,6 @@ proxy-groups:
 rules:
 - DOMAIN-SUFFIX,muse.ai,AI
 - DOMAIN-SUFFIX,meta.ai,AI
-- DOMAIN-SUFFIX,bilibili.com,国外
 - IP-CIDR,10.10.10.0/24,家,no-resolve
 - DOMAIN-SUFFIX,hga025.com,自定义,no-resolve
 - DOMAIN-SUFFIX,hga030.com,自定义,no-resolve
